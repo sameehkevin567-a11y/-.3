@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10172b">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNDc3YmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN2M0ZGZmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTEyIDE0NWM1Ni0yMiAxMDUtMTQgMTQ0IDEzdjIyMGMtMzktMjctODgtMzUtMTQ0LTEzeiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik00MDAgMTQ1Yy01Ni0yMi0xMDUtMTQtMTQ0IDEzdjIyMGMzOS0yNyA4OC0zNSAxNDQtMTN6IiBmaWxsPSIjZThlZmZmIi8+PHBhdGggZD0iTTI1NiAxNTh2MjIwIiBzdHJva2U9IiM0NzdiZmYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMDUgMjIwaC00NU0yMDUgMjY0aC00NU0zNTIgMjIwaC00NU0zNTIgMjY0aC00NSIgc3Ryb2tlPSIjNDc3YmZmIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjU4IDE4M2wtMzQgNzBoMzRsLTEyIDczIDQ0LTg2aC0zNHoiIGZpbGw9IiNmZmM4NTciIHN0cm9rZT0iI2ZmYzg1NyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNDc3YmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN2M0ZGZmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTEyIDE0NWM1Ni0yMiAxMDUtMTQgMTQ0IDEzdjIyMGMtMzktMjctODgtMzUtMTQ0LTEzeiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik00MDAgMTQ1Yy01Ni0yMi0xMDUtMTQtMTQ0IDEzdjIyMGMzOS0yNyA4OC0zNSAxNDQtMTN6IiBmaWxsPSIjZThlZmZmIi8+PHBhdGggZD0iTTI1NiAxNTh2MjIwIiBzdHJva2U9IiM0NzdiZmYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMDUgMjIwaC00NU0yMDUgMjY0aC00NU0zNTIgMjIwaC00NU0zNTIgMjY0aC00NSIgc3Ryb2tlPSIjNDc3YmZmIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjU4IDE4M2wtMzQgNzBoMzRsLTEyIDczIDQ0LTg2aC0zNHoiIGZpbGw9IiNmZmM4NTciIHN0cm9rZT0iI2ZmYzg1NyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==">
+<meta name="application-name" content="AnyDesk للمذاكرة">
+<meta name="apple-mobile-web-app-title" content="AnyDesk">
+<title>AnyDesk للمذاكرة</title>
+<style>
+:root{--bg:#0b1020;--panel:#151f37;--panel2:#0e1930;--line:#2b3b5d;--txt:#f4f7ff;--muted:#aab8d4;--mint:#62e6c5;--blue:#8aa7ff;--green:#63dca8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#203b62 0,transparent 32%),linear-gradient(145deg,#09101f,#111b32 65%,#0a1121);color:var(--txt);font-family:Tahoma,Arial,sans-serif;min-height:100vh}.wrap{max-width:1000px;margin:auto;padding:18px 14px 45px}.hero,.card{border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#1a2948,#121c33);box-shadow:0 16px 40px #0003}.hero{padding:24px;position:relative;overflow:hidden}.tag{color:var(--mint);font-size:13px;font-weight:bold}.hero h1{font-size:clamp(25px,5vw,38px);margin:9px 0}.hero p,.muted{color:var(--muted);line-height:1.8;font-size:13px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.pill{border:1px solid #3b5076;background:#0c172c;border-radius:30px;padding:8px 12px;font-size:12px;color:#dce8ff}.layout{display:grid;grid-template-columns:1.12fr .88fr;gap:15px;margin-top:15px}.card{padding:18px}.card h2{font-size:19px;margin:0 0 12px}.current{background:linear-gradient(130deg,#173c4a,#172c4c);border:1px solid #36706e;border-radius:17px;padding:16px;margin:12px 0}.unit{font-size:12px;color:var(--mint);font-weight:bold}.lesson{font-size:21px;font-weight:bold;line-height:1.65;margin:7px 0}.subject{color:#cbd8f5;font-size:13px}.progress{height:8px;background:#091326;border-radius:20px;overflow:hidden;margin:13px 0}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--mint),var(--blue));transition:.3s}.btn{border:0;border-radius:12px;padding:12px 15px;font-family:inherit;font-weight:bold;cursor:pointer;background:linear-gradient(120deg,var(--mint),var(--blue));color:#0a1830}.btn.secondary{background:#273a5d;color:#eef3ff;border:1px solid #405780}.btn.ghost{background:transparent;border:1px solid #405780;color:#e7efff}.btn:disabled{opacity:.4;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.actions .btn{flex:1}.field{display:flex;flex-direction:column;gap:7px;margin:11px 0}.field label{font-size:13px;color:#cbd8ef}.field select,.field input{background:#0b162b;color:white;border:1px solid #394e72;border-radius:11px;padding:12px;font:inherit;width:100%}.timer{text-align:center;background:#09162b;border:1px solid #2e456a;border-radius:18px;padding:18px}.clock{font-size:clamp(42px,10vw,62px);font-weight:bold;letter-spacing:2px;color:var(--mint);margin:8px}.timer-state{color:var(--muted);font-size:12px}.schedule{display:grid;gap:8px}.day{display:grid;grid-template-columns:75px 1fr;gap:9px;background:#0d1830;border:1px solid #293b5b;border-radius:12px;padding:10px}.day b{color:var(--mint);font-size:13px}.slot{display:block;color:#d9e5ff;font-size:12px;line-height:1.8}.list{display:grid;gap:7px;margin-top:12px;max-height:300px;overflow:auto}.item{background:#0c172d;border:1px solid #2a3c5d;border-radius:11px;padding:10px;display:flex;justify-content:space-between;gap:10px;font-size:12px}.item.done{opacity:.48;text-decoration:line-through}.item button{background:#2b4267;color:white;border:0;border-radius:8px;padding:6px 9px;font:inherit}.footer{text-align:center;color:#8594b2;font-size:12px;margin-top:20px}
+@media(max-width:740px){.layout{grid-template-columns:1fr}.hero{padding:20px}.card{padding:15px}}
+
+.login-screen,.study-screen{max-width:620px;margin:28px auto;padding:22px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#1a2948,#121c33);box-shadow:0 16px 40px #0005}
+.login-screen{text-align:center}.login-screen h1,.study-screen h1{margin-top:5px}.login-screen input{width:100%;padding:14px;border-radius:12px;border:1px solid #405780;background:#0b162b;color:white;font:inherit;margin:12px 0}
+.study-screen{display:none}.study-screen .lesson{font-size:24px}.welcome-message{display:none;margin-top:18px;padding:18px;border:1px solid #3a987e;border-radius:16px;background:#103b38;color:#a8ffe4;line-height:2;font-weight:bold}
+#mainApp{display:none}
+</style></head>
+<body>
+<section class="login-screen" id="loginScreen">
+  <div class="tag">✦ خطتك تبدأ باسمك</div>
+  <h1>أهلًا بك في موقع المذاكرة 📚</h1>
+  <p class="muted">اكتب اسمك، ثم اضغط ابدأ للدخول إلى خطتك الدراسية.</p>
+  <form id="loginForm">
+    <input id="studentName" type="text" maxlength="30" placeholder="اكتب اسمك هنا" autocomplete="given-name" required>
+    <button class="btn" type="submit" style="width:100%">ابدأ</button>
+  </form>
+</section>
+<section class="study-screen" id="studyScreen">
+  <div class="tag">✦ جلسة المذاكرة</div>
+  <h1>يلا نركز وننجز 💪</h1>
+  <div class="current">
+    <div class="unit" id="studyUnit"></div>
+    <div class="lesson" id="studyLesson"></div>
+    <div class="subject" id="studySubject"></div>
+  </div>
+  <div class="field"><label for="studyMinutes">مدة جلسة المذاكرة</label>
+    <select id="studyMinutes">
+      <option value="10">10 دقائق</option><option value="15">15 دقيقة</option>
+      <option value="20">20 دقيقة</option><option value="25" selected>25 دقيقة</option>
+      <option value="30">30 دقيقة</option><option value="40">40 دقيقة</option>
+      <option value="45">45 دقيقة</option><option value="60">ساعة</option>
+      <option value="75">ساعة وربع</option><option value="90">ساعة ونصف</option>
+      <option value="120">ساعتان</option>
+    </select>
+  </div>
+  <div class="timer">
+    <div class="timer-state" id="timerState">العداد جاهز — اضغط تشغيل العداد</div>
+    <div class="clock" id="clock">25:00</div>
+    <div class="progress"><span id="timerBar"></span></div>
+    <div class="actions">
+      <button class="btn" id="start" type="button">تشغيل العداد</button>
+      <button class="btn secondary" id="pause" type="button">إيقاف مؤقت</button>
+      <button class="btn ghost" id="reset" type="button">إعادة العداد</button>
+    </div>
+  </div>
+  <div class="actions">
+    <button class="btn" id="finish" type="button">أنهيت الدرس ✓</button>
+    <button class="btn secondary" id="skip" type="button">الدرس التالي ←</button>
+  </div>
+  <div class="welcome-message" id="welcomeMessage"></div>
+  <div class="actions"><button class="btn secondary" id="backHome" type="button">العودة للخطة الرئيسية</button></div>
+</section>
+<main class="wrap" id="mainApp">
+<header class="hero"><div class="tag">✦ مساعدك الدراسي الشخصي</div><h1>خطتي للمذاكرة 📚</h1><p>الصف الثالث الإعدادي · الترم الأول 2027<br>الموقع يختار لك المادة والدرس التالي تلقائيًا، وأنت تحدد وقت جلسة المذاكرة.</p><div class="pills"><span class="pill" id="date"></span><span class="pill">٤ مواد أساسية · ٤٦ درسًا</span><span class="pill">حفظ تلقائي على جهازك</span></div></header>
+<div class="layout">
+<section class="card">
+<h2>🎯 درسُك التالي</h2><p class="muted">مش محتاج تختار المادة؛ اضغط «ابدأ المذاكرة» والموقع هيعرض لك الدرس التالي بالترتيب.</p>
+<div class="current"><div class="unit" id="unitName">جاهز تبدأ؟</div><div class="lesson" id="lessonName">اضغط ابدأ المذاكرة</div><div class="subject" id="subjectName">الدراسات الاجتماعية — موقع ومظاهر سطح قارات العالم الجديد</div></div>
+<div class="field"><label for="homeMinutes">اختار مدة جلسة المذاكرة</label><select id="homeMinutes"><option value="10">10 دقائق</option><option value="15">15 دقيقة</option><option value="20">20 دقيقة</option><option value="25" selected>25 دقيقة</option><option value="30">30 دقيقة</option><option value="40">40 دقيقة</option><option value="45">45 دقيقة</option><option value="60">ساعة</option><option value="75">ساعة وربع</option><option value="90">ساعة ونصف</option><option value="120">ساعتان</option></select></div>
+<div class="actions"><button class="btn" id="openStudy" type="button">ابدأ المذاكرة ▶</button></div>
+
+</section>
+<section class="card"><h2>📖 المواد والدروس المسجلة</h2><p class="muted">دي قائمة الدروس اللي كتبتها، مرتبة حسب الوحدات. الإنجليزي تم حذفه.</p><div class="list" id="lessonList"></div><div class="actions"><button class="btn secondary" id="resetProgress">تصفير تقدم المواد</button></div></section>
+<section class="card"><h2>🗓️ مواعيد الدروس الخارجية</h2><p class="muted">المواعيد المسجلة من صورة الجدول، وتقدر تعدلها.</p><div class="schedule" id="schedule"></div><div class="actions"><button class="btn secondary" id="editSchedule">تعديل المواعيد</button></div></section>
+<section class="card"><h2>🏆 تقدمك في المذاكرة</h2><div class="lesson" id="progressText">0%</div><div class="progress"><span id="overallBar"></span></div><p class="muted" id="progressSub">ابدأ أول درس علشان نسجل إنجازك.</p></section>
+</div><div class="footer">تصميم كيفن سميح
+<div style="margin-top:14px"><button class="btn ghost" id="factoryReset" type="button">ضبط المصنع ↻</button></div>
+
+</div></main>
+<script>
+const curriculum=[
+{subject:'الدراسات الاجتماعية',units:[
+['الوحدة الأولى', ['موقع ومظاهر سطح قارات العالم الجديد','الحضارات القديمة في الأمريكتين','الكشوف الجغرافية لقارات العالم الجديد']],
+['الوحدة الثانية',['تولية محمد علي حكم مصر وتثبيت دعائم حكمه','محمد علي وبناء الدولة الحديثة في مصر','مصر في عصر خلفاء محمد علي']],
+['الوحدة الثالثة',['نظم الغابات والحشائش في قارات العالم','النظم البيئية الصحراوية والمائية في قارات العالم الجديد','التغير المناخي وتأثيره على النظم البيئية']],
+['الوحدة الرابعة',['الثورة العربية وبداية الاحتلال البريطاني لمصر','كفاح الحركة الوطنية وبناء الوعي الوطني (مصطفى كامل ومحمد فريد)']]
+]},
+{subject:'العلوم',units:[
+['الوحدة الأولى: التفاعلات الكيميائية وأثرها البيئي',['أنواع التفاعلات الكيميائية','تفاعلات الاحتراق والتلوث البيئي','التدخين ومخاطره']],
+['الوحدة الثانية: الكهربية والمغناطيسية',['التيار الكهربي','الدوائر الكهربائية','القوى الكهربائية والمغناطيسية']],
+['الوحدة الثالثة: تنوع الصفات في الكائنات الحية',['الوراثة وتنوع الصفات','الانتخاب الطبيعي والانتخاب الصناعي']],
+['الوحدة الرابعة: تاريخ كوكب الأرض',['السجل الحفري','الأزمنة الجيولوجية']]
+]},
+{subject:'اللغة العربية',units:[
+['النحو',['اسم الفاعل','اسم المفعول','صيغة المبالغة','اسم المكان','اسم الزمان','اسم الآلة']],
+['الإملاء',['الألف اللينة في الأسماء والأفعال والحروف','الهمزة في بداية الكلمة ووسطها','الهمزة المتطرفة']]
+]},
+{subject:'الرياضيات',units:[
+['الوحدة الأولى: الأعداد والعمليات عليها',['قوى القوى','المعادلات الأسية']],
+['الوحدة الثانية: الجبر',['الدالة التربيعية','مجموعة الأصفار الحقيقية لدوال كثيرات الحدود','دوال الكسور الجبرية النسبية','المجال المشترك وتساوي دوال الكسور الجبرية النسبية','العمليات على الكسور الجبرية النسبية – الجزء الأول: جمع وطرح الكسور الجبرية النسبية','العمليات على الكسور الجبرية النسبية – الجزء الثاني: ضرب وقسمة الكسور الجبرية النسبية']]
+]},
+{subject:'دروس إضافية (تُحدد أسماؤها لاحقًا)',units:[
+['دروس إضافية',['درس إضافي 1 – الاسم يُحدد لاحقًا','درس إضافي 2 – الاسم يُحدد لاحقًا','درس إضافي 3 – الاسم يُحدد لاحقًا','درس إضافي 4 – الاسم يُحدد لاحقًا','درس إضافي 5 – الاسم يُحدد لاحقًا','درس إضافي 6 – الاسم يُحدد لاحقًا','درس إضافي 7 – الاسم يُحدد لاحقًا','درس إضافي 8 – الاسم يُحدد لاحقًا']]
+]}
+];
+// ترتيب متناوب: درس من كل مادة، ثم الدرس التالي من كل مادة، مع الحفاظ على ترتيب الوحدات داخل المادة.
+const groupedFlat=[];
+curriculum.forEach(s=>s.units.forEach(u=>u[1].forEach(l=>groupedFlat.push({subject:s.subject,unit:u[0],lesson:l}))));
+const flat=[];
+const subjectQueues=curriculum.filter(s=>s.subject!=='دروس إضافية (تُحدد أسماؤها لاحقًا)').map(s=>{
+  const lessons=[];
+  s.units.forEach(u=>u[1].forEach(l=>lessons.push({subject:s.subject,unit:u[0],lesson:l})));
+  return lessons;
+});
+for(let round=0;subjectQueues.some(q=>round<q.length);round++){
+  subjectQueues.forEach(q=>{if(round<q.length)flat.push(q[round]);});
+}
+// الدروس الثمانية الإضافية في نهاية الخطة حتى لا تغيّر ترتيب المواد الأصلية.
+const extraSubject=curriculum.find(s=>s.subject==='دروس إضافية (تُحدد أسماؤها لاحقًا)');
+extraSubject.units.forEach(u=>u[1].forEach(lesson=>flat.push({subject:extraSubject.subject,unit:u[0],lesson})));
+// تحويل التقدم القديم حسب اسم المادة والوحدة والدرس حتى لا يضيع بعد تغيير الترتيب.
+const lessonKey=x=>x.subject+'|'+x.unit+'|'+x.lesson;
+const newIndexByKey=new Map(flat.map((x,i)=>[lessonKey(x),i]));
+let completed=[];
+try{
+  const oldCompleted=JSON.parse(localStorage.getItem('kevinCompletedV2')||'[]');
+  if(Array.isArray(oldCompleted)) completed=oldCompleted.map(i=>groupedFlat[i]).filter(Boolean).map(x=>newIndexByKey.get(lessonKey(x))).filter(i=>i!==undefined);
+}catch(e){completed=[];}
+let oldIndex=Number(localStorage.getItem('kevinIndexV2')||0);
+if(!Number.isFinite(oldIndex)||oldIndex<0)oldIndex=0;
+let index=oldIndex<groupedFlat.length?(newIndexByKey.get(lessonKey(groupedFlat[oldIndex]))??0):flat.length;
+
+let schedule=JSON.parse(localStorage.getItem('kevinScheduleV2')||'null')||[
+{day:'السبت',items:['الإنجليزية 10:00 ص','العلوم 11:30 ص']},
+{day:'الأحد',items:['الدراسات الاجتماعية 3:00 – 4:00 م']},
+{day:'الاثنين',items:['موعد غير واضح بالصورة – راجعه']},
+{day:'الثلاثاء',items:['العربي 3:00 – 4:00 م']},
+{day:'الأربعاء',items:['الدراسات الاجتماعية 3:00 – 4:00 م','العلوم 4:00 – 5:00 م']},
+{day:'الخميس',items:['العربي 3:00 – 4:00 م']},
+{day:'الجمعة',items:['الرياضيات 2:00 – 3:30 م']}
+];
+let remain=25*60,total=25*60,interval=null,started=false;
+
+const $=id=>document.getElementById(id);
+let studentName=localStorage.getItem('kevinStudentNameV1')||'';
+function enterApp(){
+  $('loginScreen').style.display='none';
+  $('mainApp').style.display='block';
+  $('studyScreen').style.display='none';
+}
+if(studentName){$('studentName').value=studentName;enterApp();}
+$('loginForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const value=$('studentName').value.trim();
+  if(!value){alert('اكتب اسمك أولًا');return;}
+  studentName=value;
+  localStorage.setItem('kevinStudentNameV1',studentName);
+  enterApp();
+});
+
+function save(){localStorage.setItem('kevinCompletedV2',JSON.stringify(completed));localStorage.setItem('kevinIndexV2',String(index));localStorage.setItem('kevinScheduleV2',JSON.stringify(schedule))}
+function currentIndex(){while(index<flat.length&&completed.includes(index))index++;return index}
+function showLesson(){let i=currentIndex();if(i>=flat.length){$('unitName').textContent='🎉 أكملت كل الدروس';$('lessonName').textContent='مبروك يا بطل!';$('subjectName').textContent='أنهيت قائمة الدروس المسجلة كلها.';}else{let x=flat[i];$('unitName').textContent=x.unit;$('lessonName').textContent=x.lesson;$('subjectName').textContent='المادة: '+x.subject+' · الدرس '+(i+1)+' من '+flat.length;}renderList();renderProgress();save()}
+function renderList(){let box=$('lessonList');box.innerHTML='';curriculum.forEach(s=>{let h=document.createElement('div');h.className='item';h.innerHTML='<b></b><span></span>';h.querySelector('b').textContent=s.subject;h.querySelector('span').textContent=s.units.reduce((n,u)=>n+u[1].length,0)+' درس';box.appendChild(h);s.units.forEach(u=>{let head=document.createElement('div');head.className='item';head.style.color='#65e4c5';head.textContent=u[0];box.appendChild(head);u[1].forEach(l=>{let i=flat.findIndex(x=>x.lesson===l&&x.subject===s.subject);let row=document.createElement('div');row.className='item'+(completed.includes(i)?' done':'');let name=document.createElement('span');name.textContent=l;let status=document.createElement('small');status.textContent=completed.includes(i)?'تم ✓':(i===currentIndex()?'التالي ←':'');row.append(name,status);box.appendChild(row)})})})}
+function renderProgress(){let n=completed.length,p=Math.round(n/flat.length*100);$('progressText').textContent=p+'%';$('overallBar').style.width=p+'%';$('progressSub').textContent=n+' درس مكتمل من '+flat.length+' درس.'}
+function renderSchedule(){let box=$('schedule');box.innerHTML='';schedule.forEach(d=>{let row=document.createElement('div');row.className='day';let b=document.createElement('b');b.textContent=d.day;let span=document.createElement('div');d.items.forEach(v=>{let x=document.createElement('span');x.className='slot';x.textContent=v;span.appendChild(x)});row.append(b,span);box.appendChild(row)})}
+function clock(){let m=Math.floor(remain/60),s=remain%60;$('clock').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');$('timerBar').style.width=(total?((total-remain)/total*100):0)+'%'}
+function stop(){clearInterval(interval);interval=null}
+
+$('openStudy').onclick=()=>{
+  const i=currentIndex();
+  if(i>=flat.length){alert('أكملت كل الدروس المسجلة!');return;}
+  const item=flat[i];
+  $('studyUnit').textContent=item.unit;
+  $('studyLesson').textContent=item.lesson;
+  $('studySubject').textContent='المادة: '+item.subject+' · الدرس '+(i+1)+' من '+flat.length;
+  $('studyMinutes').value=$('homeMinutes').value;
+  $('mainApp').style.display='none';
+  $('studyScreen').style.display='block';
+  $('welcomeMessage').style.display='none';
+  stop();
+  remain=Number($('studyMinutes').value)*60;total=remain;started=false;
+  $('timerState').textContent='العداد جاهز — اضغط تشغيل العداد';
+  clock();
+};
+$('backHome').onclick=()=>{
+  stop();
+  $('studyScreen').style.display='none';
+  $('mainApp').style.display='block';
+};
+
+$('studyMinutes').onchange=()=>{stop();remain=Number($('studyMinutes').value)*60;total=remain;started=false;$('timerState').textContent='العداد جاهز — اضغط ابدأ';clock()};
+$('start').onclick=()=>{if(currentIndex()>=flat.length)return;if(interval)return;if(!started){remain=Number($('studyMinutes').value)*60;total=remain;started=true} $('timerState').textContent='وقت المذاكرة شغال — ركّز في الدرس';interval=setInterval(()=>{remain--;clock();if(remain<=0){stop();$('timerState').textContent='انتهى الوقت! خذ راحة قصيرة';if(navigator.vibrate)navigator.vibrate([180,100,180])}},1000)};
+$('pause').onclick=()=>{stop();$('timerState').textContent='المؤقت متوقف مؤقتًا'};
+$('reset').onclick=()=>{stop();remain=Number($('studyMinutes').value)*60;total=remain;started=false;$('timerState').textContent='تمت إعادة العداد';clock()};
+$('finish').onclick=()=>{
+  let i=currentIndex();if(i>=flat.length)return;
+  completed.push(i);index=i+1;stop();
+  remain=Number($('studyMinutes').value)*60;total=remain;started=false;clock();
+  $('timerState').textContent='أحسنت! أنهيت الدرس بنجاح';
+  const message=`أحسنت يا ${studentName}، لقد أثبت اليوم أنك قادر على الالتزام والتركيز وصناعة التقدم بخطوات ثابتة. كل درس تنهيه يضيف إلى علمك وثقتك بنفسك، ولا تجعل صعوبة أي فكرة توقفك؛ خذ وقتك، وراجع بهدوء، واسأل عندما تحتاج، وافتخر بمحاولتك واجتهادك. استمر بنفس الحماس، فالمستقبل يُبنى بالتعلم والصبر والعمل الجميل دائمًا. بالتوفيق`;
+  $('welcomeMessage').textContent=message;
+  $('welcomeMessage').style.display='block';
+  showLesson();
+  if(currentIndex()<flat.length){
+    const next=flat[currentIndex()];
+    $('studyUnit').textContent='الدرس التالي: '+next.unit;
+    $('studyLesson').textContent=next.lesson;
+    $('studySubject').textContent='المادة: '+next.subject+' · يمكنك الرجوع للخطة أو متابعة الدرس التالي.';
+  }else{
+    $('studyUnit').textContent='اكتملت كل الدروس';
+    $('studyLesson').textContent='مبروك! أنهيت الخطة كاملة';
+    $('studySubject').textContent='أحسنت على اجتهادك.';
+  }
+};
+$('skip').onclick=()=>{
+  let i=currentIndex();if(i<flat.length){index=i+1;showLesson();stop();
+    remain=Number($('studyMinutes').value)*60;total=remain;started=false;clock();
+    $('welcomeMessage').style.display='none';
+    if(currentIndex()<flat.length){const item=flat[currentIndex()];$('studyUnit').textContent=item.unit;$('studyLesson').textContent=item.lesson;$('studySubject').textContent='المادة: '+item.subject;}
+    else{$('studyUnit').textContent='اكتملت الدروس';$('studyLesson').textContent='مبروك!';$('studySubject').textContent='أنهيت قائمة الدروس.';}
+  }
+};
+$('resetProgress').onclick=()=>{if(confirm('متأكد إنك عايز تصفر كل تقدمك؟')){completed=[];index=0;showLesson()}};
+$('editSchedule').onclick=()=>{let text=schedule.map(d=>d.day+'|'+d.items.join(';')).join('\n');let v=prompt('كل يوم في سطر: اليوم|المادة والوقت;مادة أخرى والوقت',text);if(v===null)return;try{schedule=v.split('\n').filter(Boolean).map(line=>{let a=line.split('|');return{day:a[0].trim(),items:(a[1]||'').split(';').filter(Boolean).map(x=>x.trim())}});save();renderSchedule()}catch(e){alert('راجع صيغة المواعيد وحاول تاني')}};
+$('date').textContent=new Date().toLocaleDateString('ar-EG',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+showLesson();renderSchedule();clock();
+$('factoryReset').onclick=()=>{
+  if(confirm('ضبط المصنع؟ سيتم مسح كل التقدم والمواعيد والتعديلات المحفوظة وإرجاع الموقع كما كان عند فتحه لأول مرة.')) {
+    ['kevinCompletedV2','kevinIndexV2','kevinScheduleV2','kevinTasks','kevinTaskDate','kevinSchedule'].forEach(k=>localStorage.removeItem(k));
+    location.reload();
+  }
+};
+</script></body></html>
